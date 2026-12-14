@@ -19,8 +19,8 @@ This Python script automates the process of fetching popular GitHub repositories
 
 1. Clone this repository:
    ```
-   git clone https://github.com/yourusername/github-repo-analyzer.git
-   cd github-repo-analyzer
+   git clone https://github.com/mrconter1/StarRatio.git
+   cd StarRatio
    ```
 
 2. Install the required Python library:
@@ -32,20 +32,20 @@ This Python script automates the process of fetching popular GitHub repositories
 
 ## Usage
 
-1. Set the desired parameters in the script:
+1. Set the desired parameters at the bottom of `main.py`:
    - `star_filter`: Minimum number of stars for repositories to analyze
    - `num_of_repos_to_fetch`: Number of repositories to fetch and analyze
 
 2. Run the script:
    ```
-   python github_repo_analyzer.py
+   python main.py
    ```
 
-3. The script will output the list of fetched repositories and their respective line counts.
+3. The script prints the fetched repository names and, for each clone, its line count.
 
 ## How it Works
 
-1. **Fetching Repositories**: The `fetch_github_repos` function uses GitHub's search API to find repositories with a specified minimum number of stars.
+1. **Fetching Repositories**: The `fetch_github_repos` function reads GitHub's repository search results (the JSON behind github.com/search) to find repositories with a specified minimum number of stars.
 
 2. **Cloning Repositories**: Each repository is cloned into a temporary directory using a shallow clone to save time and space.
 
